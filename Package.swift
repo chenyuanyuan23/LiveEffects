@@ -24,7 +24,8 @@ let package = Package(
     ],
     dependencies: [
         // SvgaPlayerKit 用 SVGAPlayer.h / SVGAParser 完成 SVGA 播放
-        .package(url: "https://github.com/chenyuanyuan23/SVGAPlayer-iOS.git", revision: "95f71a7c066c951c988a395048ee7e2a7e692f58"),
+        // d117791: exclude protobuf-runtime/GPBProtocolBuffers.m (umbrella source 跟 SPM 单文件编译撞重复符号)
+        .package(url: "https://github.com/chenyuanyuan23/SVGAPlayer-iOS.git", revision: "d1177912343a41a5093a7ee431f716e2c9490643"),
         // VapPlayerKit 用 QGVAPWrapView (Tencent VAP) 完成 VAP 播放
         .package(url: "https://github.com/chenyuanyuan23/QGVAPlayer.git", revision: "760cf0b5ea3ac3f8a578195dd5a95307cce40f19"),
     ],
